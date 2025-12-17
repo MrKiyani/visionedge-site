@@ -7,6 +7,10 @@
   --accent-pink: #CC61A6;
   --accent-rose: #DD929F;
   --highlight-color: #EED0C4;
+  --accent-primary: #f8c31b;
+  --accent-light: #ffd770;
+  --glow-amber-sm: 0 0 12px rgba(248, 195, 27, 0.35);
+  --font-family-display: var(--font-family);
   --text-primary: #1C1F4A;
   --text-secondary: #2E2E2E;
   --text-light: #6B7280;
@@ -99,6 +103,12 @@
   --z-modal: 1040;
   --z-popover: 1050;
   --z-tooltip: 1060;
+}
+
+.header {
+  --primary-color: rgb(19, 17, 12);
+  --text-primary: #f2f5f0;
+  --text-secondary: #e0e8df;
 }
 
 /* ===== BASE STYLES ===== */

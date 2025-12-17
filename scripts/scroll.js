@@ -12,11 +12,11 @@ export function initializeScrollEffects() {
     // Get hero section height
     const heroHeight = heroSection ? heroSection.offsetHeight : 0;
     
-    // Apply glassmorphism effect when scrolled past hero section
+    // Apply header scroll effect when scrolled past hero section
     if (currentScrollY > heroHeight - 100) {
-      header.classList.add('scroll-header');
+      header.classList.add('scroll-down');
     } else {
-      header.classList.remove('scroll-header');
+      header.classList.remove('scroll-down');
     }
     
     // Parallax effect for hero section (disabled on mobile for performance)
